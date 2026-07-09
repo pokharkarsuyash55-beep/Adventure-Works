@@ -1,149 +1,156 @@
 # 📊 Adventure Works Sales Analysis
 
 ## 📌 Project Overview
-The Adventure Works Sales Analysis project focuses on analyzing sales performance using the Adventure Works dataset. The project involves data cleaning, SQL-based analysis, and building interactive dashboards in **Microsoft Excel, Tableau, and Power BI** to uncover business insights and support data-driven decision-making.
+
+The Adventure Works Sales Analysis project focuses on analyzing sales data to identify revenue trends, product performance, customer behavior, and regional sales insights. The project uses SQL for data analysis and Excel, Tableau, and Power BI to create interactive dashboards for business reporting and decision-making.
 
 ---
 
 ## 🎯 Objectives
-- Analyze sales performance across products, customers, and regions.
+
+- Analyze overall sales performance and revenue trends.
 - Identify top-performing products and categories.
-- Monitor Revenue, Profit, and Sales Growth.
-- Create interactive dashboards using multiple BI tools.
-- Generate actionable business insights.
+- Evaluate regional and customer sales performance.
+- Track important business KPIs.
+- Build interactive dashboards using multiple visualization tools.
 
 ---
 
 ## 🛠️ Tools & Technologies
-- **SQL**
-- **Microsoft Excel**
-- **Power BI**
-- **Tableau**
+
+- SQL
+- Microsoft Excel
+- Power BI
+- Tableau
 
 ---
 
-## 📂 Dataset
-**Adventure Works Sales Dataset**
+## 📂 Dataset Description
 
-The dataset includes:
+The Adventure Works dataset contains sales-related information including:
+
 - Sales Orders
-- Products
 - Customers
-- Sales Territories
+- Products
 - Product Categories
+- Sales Territories
+- Order Dates
 - Revenue
 - Profit
-- Order Dates
 
 ---
 
-## 📈 Dashboards Created
+# 🔍 Project Workflow
 
-### 📊 Microsoft Excel Dashboard
-- Pivot Tables
-- Pivot Charts
-- Slicers
-- KPI Cards
-- Monthly Sales Trend
+## 1. Data Cleaning & Preparation
+
+- Removed duplicate records.
+- Handled missing values.
+- Standardized data formats.
+- Prepared data for analysis and visualization.
+
+---
+
+## 2. Data Analysis Using SQL
+
+Performed SQL analysis to:
+
+- Calculate total revenue and profit.
+- Identify top-selling products.
+- Analyze sales trends over time.
+- Compare regional performance.
+- Generate business insights.
+
+---
+
+## 3. Dashboard Development
+
+Created interactive dashboards using:
+
+### 📊 Excel Dashboard
+
+Features:
+- KPI cards
+- Pivot tables
+- Pivot charts
+- Sales trend analysis
+- Product performance analysis
+
 
 ### 📊 Power BI Dashboard
-- Revenue & Profit KPIs
-- Sales by Category
-- Sales by Region
-- Customer Analysis
-- Interactive Filters and Slicers
+
+Features:
+- Revenue and Profit KPIs
+- Sales growth analysis
+- Category performance
+- Regional analysis
+- Interactive filters and slicers
+
 
 ### 📊 Tableau Dashboard
-- Product Performance
-- Sales Trend Analysis
-- Regional Sales Comparison
-- Interactive Visualizations
+
+Features:
+- Sales trend visualization
+- Product comparison
+- Customer analysis
+- Regional performance dashboard
 
 ---
 
-## 🔍 Project Workflow
+# 📈 Key Insights
 
-### 1. Data Preparation
-- Imported the Adventure Works dataset
-- Cleaned missing values and duplicate records
-- Standardized data formats
-
-### 2. Data Analysis
-- Used SQL queries to analyze sales performance
-- Calculated business KPIs
-- Identified top-performing products and regions
-
-### 3. Dashboard Development
-- Built dashboards in **Excel**, **Power BI**, and **Tableau**
-- Added interactive filters, charts, and KPI cards
-- Designed reports for easy business analysis
+- Identified high-revenue generating products and categories.
+- Analyzed monthly sales patterns.
+- Compared sales performance across regions.
+- Evaluated customer purchasing trends.
+- Monitored business KPIs for decision-making.
 
 ---
 
-## 📊 Key Insights
-- Identified the highest revenue-generating products.
-- Compared sales performance across different regions.
-- Analyzed monthly sales trends and seasonality.
-- Evaluated customer purchasing patterns.
-- Tracked business KPIs including Revenue, Profit, and Growth.
-
----
-
-## 📁 Project Structure
+# 📁 Project Structure
 
 ```
 Adventure-Works-Sales-Analysis/
+
 │
 ├── Dataset/
-│   └── AdventureWorks.csv
+│   └── AdventureWorks_Sales.csv
 │
 ├── SQL/
-│   └── Queries.sql
+│   └── adventure_works_queries.sql
 │
 ├── Excel Dashboard/
-│   └── AdventureWorks.xlsx
+│   └── Adventure_Works_Dashboard.xlsx
 │
 ├── Power BI Dashboard/
-│   └── AdventureWorks.pbix
+│   └── Adventure_Works_Dashboard.pbix
 │
 ├── Tableau Dashboard/
-│   └── AdventureWorks.twbx
-│
-├── Images/
-│   ├── excel_dashboard.png
-│   ├── powerbi_dashboard.png
-│   └── tableau_dashboard.png
+│   └── Adventure_Works_Dashboard.twbx
 │
 └── README.md
 ```
 
 ---
 
-## 🚀 Skills Demonstrated
+# 🚀 Skills Demonstrated
+
 - SQL Query Writing
-- Data Cleaning & Transformation
-- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Exploratory Data Analysis
 - KPI Reporting
-- Dashboard Design
 - Business Intelligence
-- Microsoft Excel
+- Data Visualization
+- Dashboard Development
 - Power BI
 - Tableau
-- Data Visualization
+- Excel
 
 ---
 
-## 📌 Future Enhancements
-- Add sales forecasting.
-- Build customer segmentation analysis.
-- Develop an executive dashboard.
-- Deploy dashboards online for easier access.
-
----
-
-## 👨‍💻 Author
+# 👨‍💻 Author
 
 **Suyash Pokharkar**
 
-- **GitHub:** https://github.com/yourusername
-- **LinkedIn:** https://linkedin.com/in/yourprofile
+GitHub: Add your profile link  
+LinkedIn: Add your profile link
